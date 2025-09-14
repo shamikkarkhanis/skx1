@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import dynamic from "next/dynamic";
 const BlockNoteEditor = dynamic(() => import("@/components/BlockNoteEditor"), { ssr: false });
+const ChatPanel = dynamic(() => import("@/components/ChatPanel"), { ssr: false });
 
 type NoteListItem = {
   id: string;
@@ -332,6 +333,8 @@ export default function NotesShell({ spaceId }: { spaceId?: string }) {
             );
           })()}
         </div>
+        <div className="flex-1" />
+        <ChatPanel noteId={selectedId} />
       </main>
     </div>
   );
