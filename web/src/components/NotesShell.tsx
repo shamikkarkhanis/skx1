@@ -333,8 +333,7 @@ export default function NotesShell({ spaceId }: { spaceId?: string }) {
             );
           })()}
         </div>
-        <div className="flex-1" />
-        <ChatPanel noteId={selectedId} />
+          <ChatPanel className="absolute top-10" noteId={selectedId} />
       </main>
     </div>
   );
